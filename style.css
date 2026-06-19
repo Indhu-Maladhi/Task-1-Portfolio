@@ -1,0 +1,8 @@
+body{font-family:Arial,sans-serif;background:#f4f4f4;margin:0;padding:0}
+header{background:#222;color:white;text-align:center;padding:40px 20px}
+section{background:white;margin:20px;padding:20px;border-radius:10px}
+#about img,.project img{width:180px;border-radius:10px}
+h2{color:#222}
+.project{margin-top:20px}
+a{display:inline-block;padding:10px 15px;background:#222;color:white;text-decoration:none;border-radius:5px}
+footer{background:#222;color:white;text-align:center;padding:15px}
